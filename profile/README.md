@@ -1,28 +1,28 @@
 # Tech-Palle
 
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/859e5c0b-c5b4-41f2-80d7-23ba9d770a1a" width="100" alt="Rythm logo" />
-</p>
-<h2 align="center">Rythm</h2>
-
 <table>
   <tr>
-    <td width="40%" align="center">
-      <img src="https://github.com/user-attachments/assets/aaf07abd-eb2e-46de-bcd3-4e54d2317436" width="240" alt="Rythm music player screenshot" />
-    </td>
-    <td width="60%" valign="middle">
-      <h3>Offline Music Player</h3>
-      <p>Enjoy your favourite music, anytime, anywhere. Rythm lets you play and manage music stored on your device.</p>
-      <p>
-        • Play your local music collection<br/>
-        • Create and manage playlists<br/>
-        • Enjoy a clean, simple player experience
+    <td width="50%" valign="top" align="center">
+      <p align="center">
+        <img src="https://github.com/user-attachments/assets/705d06de-bcf3-49d0-ac04-75a6c0c7ed6b" width="100%" alt="Tech-Palle showcase banner" />
       </p>
-      <p><b>Designed for music lovers.</b></p>
+      <table>
+        <tr>
+          <td width="110" align="center" valign="middle">
+            <img src="https://github.com/user-attachments/assets/1049f430-6bee-4b42-8d4c-a685700ad400" width="90" alt="Rythm app logo" />
+          </td>
+          <td valign="middle">
+            <h2>Rythm</h2>
+            <p><b>Offline Music Player</b></p>
+            <p>Your music, your way. Enjoy and manage your favourite songs stored on your device, anytime, anywhere.</p>
+          </td>
+        </tr>
+      </table>
     </td>
   </tr>
 </table>
+
+---
 
 <p align="center">
   <sub>Designed and developed by Tech-Palle</sub>
